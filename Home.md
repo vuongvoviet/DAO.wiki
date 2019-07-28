@@ -16,3 +16,9 @@ Các cơ quan tài phán cho DAO :
 [Kleros](https://kleros.io/?source=post_page---------------------------)
 [Aragon Court](https://blog.aragon.org/aragon-network-jurisdiction-part-1-decentralized-court-c8ab2a675e82/?source=post_page---------------------------)
 
+Một số tổ chức truyền thống nhận cung cấp tài phán cho các DAO như [Vermont](https://www.reddit.com/r/ethereum/comments/bzcxkv/first_limited_liability_dao_formed_in_vermont/), Malta, United Kingdom
+
+
+Trang liên quan đến DAO
+
+[DAOtalk](https://daotalk.org/)
